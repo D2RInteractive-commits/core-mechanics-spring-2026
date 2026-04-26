@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://coooae4hn2im3"]
+
+[ext_resource type="Script" uid="uid://dlxm7fmqnhn0o" path="res://player.gd" id="1_0e48y"]
+[ext_resource type="Texture2D" uid="uid://bm2tm4fmmb545" path="res://icon.svg" id="2_epypp"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_0hol4"]
+radius = 28.0
+height = 118.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0e48y"]
+size = Vector2(11.024997, 0.49999917)
+
+[node name="Node2D" type="Node2D" unique_id=1610510718]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=2088315900]
+script = ExtResource("1_0e48y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1252607650]
+shape = SubResource("CapsuleShape2D_0hol4")
+
+[node name="Sprite2D" type="Sprite2D" parent="Player" unique_id=1723356772]
+texture = ExtResource("2_epypp")
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=267963576]
+offset = Vector2(0, -100)
+
+[node name="Floor" type="StaticBody2D" parent="." unique_id=868219804]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor" unique_id=526891955]
+position = Vector2(2.249979, 199.00002)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_0e48y")
+one_way_collision = true
+debug_color = Color(0.5986338, 0.5382484, 0.23544517, 0.41960785)
+
+[node name="Line2D" type="Line2D" parent="Floor" unique_id=1896283741]
+position = Vector2(235.5, 0)
+scale = Vector2(0.5974359, 1)
+points = PackedVector2Array(-575, 200, -397.5322, 200, -205.04294, 200)
+default_color = Color(1.0287886, 0.47925475, 0, 1)
+
+[node name="Floor2" type="StaticBody2D" parent="." unique_id=1946128314 groups=["platforms"]]
+position = Vector2(309, -50)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor2" unique_id=264057594 groups=["platforms"]]
+position = Vector2(-377.5, 14.000005)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_0e48y")
+one_way_collision = true
+debug_color = Color(0.5986338, 0.5382484, 0.23544517, 0.41960785)
+
+[node name="Line2D" type="Line2D" parent="Floor2" unique_id=1615638633]
+points = PackedVector2Array(-487, 13, -264, 13)
+default_color = Color(1, 0.47843137, 0, 1)
+
+[node name="Floor3" type="StaticBody2D" parent="." unique_id=1165967539 groups=["platforms"]]
+position = Vector2(597, 100)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor3" unique_id=979790230 groups=["platforms"]]
+position = Vector2(-375.99997, 13.000015)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_0e48y")
+one_way_collision = true
+debug_color = Color(0.5986338, 0.5382484, 0.23544517, 0.41960785)
+
+[node name="Line2D" type="Line2D" parent="Floor3" unique_id=671912902]
+points = PackedVector2Array(-487, 13, -264, 13)
+default_color = Color(1, 0.47843137, 0, 1)
+
+[node name="Floor4" type="StaticBody2D" parent="." unique_id=2072488217 groups=["platforms"]]
+position = Vector2(598, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor4" unique_id=1083490273 groups=["platforms"]]
+position = Vector2(-375.99997, 13.000015)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_0e48y")
+one_way_collision = true
+debug_color = Color(0.5986338, 0.5382484, 0.23544517, 0.41960785)
+
+[node name="Line2D" type="Line2D" parent="Floor4" unique_id=1757390255]
+points = PackedVector2Array(-487, 13, -264, 13)
+default_color = Color(1, 0.47843137, 0, 1)
+
+[node name="Floor5" type="StaticBody2D" parent="." unique_id=771559690 groups=["platforms"]]
+position = Vector2(322, -177)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor5" unique_id=721528320 groups=["platforms"]]
+position = Vector2(-375.99997, 13.000015)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_0e48y")
+one_way_collision = true
+debug_color = Color(0.5986338, 0.5382484, 0.23544517, 0.41960785)
+
+[node name="Line2D" type="Line2D" parent="Floor5" unique_id=1595805657]
+points = PackedVector2Array(-487, 13, -264, 13)
+default_color = Color(1, 0.47843137, 0, 1)
+
+[node name="Floor6" type="StaticBody2D" parent="." unique_id=620933020 groups=["platforms"]]
+position = Vector2(557, -321)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor6" unique_id=1912576399 groups=["platforms"]]
+position = Vector2(-375.99997, 13.000015)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_0e48y")
+one_way_collision = true
+debug_color = Color(0.5986338, 0.5382484, 0.23544517, 0.41960785)
+
+[node name="Line2D" type="Line2D" parent="Floor6" unique_id=15828751]
+points = PackedVector2Array(-487, 13, -264, 13)
+default_color = Color(1, 0.47843137, 0, 1)
+
+[node name="Floor7" type="StaticBody2D" parent="." unique_id=1855891527 groups=["platforms"]]
+position = Vector2(261, -378)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor7" unique_id=716586360 groups=["platforms"]]
+position = Vector2(-375.99997, 13.000015)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_0e48y")
+one_way_collision = true
+debug_color = Color(0.5986338, 0.5382484, 0.23544517, 0.41960785)
+
+[node name="Line2D" type="Line2D" parent="Floor7" unique_id=798519198]
+points = PackedVector2Array(-487, 13, -264, 13)
+default_color = Color(1, 0.47843137, 0, 1)
+
+[node name="Floor8" type="StaticBody2D" parent="." unique_id=2097664152 groups=["platforms"]]
+position = Vector2(417, -260)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor8" unique_id=1602345018 groups=["platforms"]]
+position = Vector2(-375.99997, 13.000015)
+scale = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_0e48y")
+one_way_collision = true
+debug_color = Color(0.5986338, 0.5382484, 0.23544517, 0.41960785)
+
+[node name="Line2D" type="Line2D" parent="Floor8" unique_id=1096085732]
+points = PackedVector2Array(-487, 13, -264, 13)
+default_color = Color(1, 0.47843137, 0, 1)
