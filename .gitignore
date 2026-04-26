@@ -1,0 +1,11 @@
+# Godot 4+
+.godot/
+.import/
+
+# Export/build files
+.export/
+.build/
+
+# OS junk
+.DS_Store
+Thumbs.db
